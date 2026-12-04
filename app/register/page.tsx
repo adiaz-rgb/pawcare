@@ -209,8 +209,7 @@ export default function RegisterPage() {
 
         {/* Subtle Copyright Footer */}
         <p className="text-xs text-white/50 z-10">
-          © {new Date().getFullYear()} PawCare Veterinary &amp; Adoption System.
-          All rights reserved.
+          © 2026 PawCare Veterinary &amp; Adoption System. All rights reserved.
         </p>
       </div>
 

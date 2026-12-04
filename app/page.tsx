@@ -162,7 +162,7 @@ export default function Home() {
       {/* Minimal Footer */}
       <footer className="border-t border-[#171717]/10 bg-[#F4F5F4] py-6 px-6">
         <div className="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-[#171717]/50">
-          <p>© {new Date().getFullYear()} PawCare Veterinary &amp; Adoption.</p>
+          <p> 2026 PawCare Veterinary &amp; Adoption.</p>
           <div className="flex items-center gap-4">
             <Link href={CONFIG.ROUTES.LOGIN} className="hover:text-[#171717]">
               Sign In
